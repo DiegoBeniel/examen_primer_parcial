@@ -1,0 +1,102 @@
+body {
+    background-color: rgb(50, 50, 50);
+    color: #F5F5F5;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: #C5A047;
+    border: 3px solid #C5A047;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #C5A047;
+    margin-bottom: 15px;
+}
+
+.fondo{
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.seccion-borrar {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: right;
+}
+
+#entradaTarea {
+    background: white;
+    border: 2px solid #C5A047;
+    border-radius: 10px;
+    padding: 15px;
+    color: black;
+    font-size: 20px;
+    width: 70%;
+}
+
+#boton {
+    background-color: #C5A047;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-left: 8px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    font-size: 20px;
+    text-align: left;
+}
+
+li {
+    background: #1e1e1e;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 10px;
+}
+li button {
+    margin-left: 15px;
+    background-color: #C5A047;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 10px;
+}
+
+.completada {
+    text-decoration: line-through;
+    color: #555;
+}
+
+.boton_completado{
+    background-color: rgb(0, 38, 128);
+    color:white;
+    float: right;
+    font-size: 15px;
+    
+}
+.boton_borrar {
+    color: white;
+    background-color: red;
+    border: 2px solid #c0392b;
+    margin-top: auto;
+    float: right;
+    font-size: 15px;
+}
+footer{
+    text-align: center;
+    margin-top: 0px;
+    color: white;
+    font-size: 14px;
+}
